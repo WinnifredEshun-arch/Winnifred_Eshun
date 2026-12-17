@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The personal portfolio of Winnifred Eshun, a student of KNUST.">
+    <title>Winnifred Eshun | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">WE<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="#contact" class="nav-button">Contact Me</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">WELCOME TO MY PERSONAL SPACE</p>
+
+            <h1>Hello, I'm <span>Winnifred Eshun.</span></h1>
+
+            <h2>A Student, Dreamer & Future Professional.</h2>
+
+            <p>
+                I am an ambitious student of Kwame Nkrumah University
+                of Science and Technology (KNUST), passionate about
+                learning, personal development and creating a meaningful
+                future.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#about" class="btn primary-btn">Discover More</a>
+                <a href="portfolio.html" class="btn secondary-btn">My Portfolio</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="profile-circle">
+                <img src="winnie3.jpeg" alt="Winnifred">
+            </div>
+            <p>Ambitious. Focused. Determined.</p>
+        </div>
+    </section>
+
+    <section class="about section" id="about">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+
+        <p class="section-text">
+            My name is Winnifred Eshun. I am a student at Kwame Nkrumah
+            University of Science and Technology, Ghana. I am a young
+            woman with big dreams, a positive mindset and a strong desire
+            to become successful through hard work and continuous learning.
+        </p>
+
+        <p class="section-text">
+            I believe that growth comes from embracing opportunities,
+            learning from experiences and remaining committed to one's
+            goals. I enjoy discovering new things, developing my abilities
+            and challenging myself to become a better version of myself.
+        </p>
+
+        <div class="about-cards">
+            <article class="info-card">
+                <h3>My Personality</h3>
+                <p>Determined, curious, creative and open-minded.</p>
+            </article>
+
+            <article class="info-card">
+                <h3>My Mindset</h3>
+                <p>Growth, excellence, discipline and perseverance.</p>
+            </article>
+
+            <article class="info-card">
+                <h3>My Vision</h3>
+                <p>To build a successful future and make a positive impact.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="education section" id="education">
+        <p class="eyebrow">MY ACADEMIC JOURNEY</p>
+        <h2>Education</h2>
+
+        <article class="education-card">
+            <span class="education-icon">🎓</span>
+            <div>
+                <h3>Kwame Nkrumah University of Science and Technology</h3>
+                <p>KNUST | Kumasi, Ghana</p>
+                <p>Currently pursuing my academic journey and developing
+                   the knowledge and skills needed for the future.</p>
+            </div>
+        </article>
+    </section>
+
+    <section class="skills section" id="skills">
+        <p class="eyebrow">WHAT I BRING</p>
+        <h2>My Skills & Strengths</h2>
+
+        <div class="skills-grid">
+            <div class="skill">Communication</div>
+            <div class="skill">Teamwork</div>
+            <div class="skill">Creativity</div>
+            <div class="skill">Problem Solving</div>
+            <div class="skill">Time Management</div>
+            <div class="skill">Adaptability</div>
+            <div class="skill">Willingness to Learn</div>
+            <div class="skill">Leadership Potential</div>
+        </div>
+    </section>
+
+    <section class="contact section" id="contact">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Get In Touch</h2>
+
+        <p class="section-text">
+            Have an opportunity, idea or message to share?
+            I would love to hear from you.
+        </p>
+
+        <form id="contactForm" class="contact-form" novalidate>
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label for="message">Your Message</label>
+            <textarea id="message" rows="5"
+                      placeholder="Write your message here..." required></textarea>
+
+            <button type="submit" class="btn primary-btn">Send Message</button>
+            <p id="formFeedback" aria-live="polite"></p>
+        </form>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 Winnifred Eshun. All Rights Reserved.</p>
+    <p>Designed with purpose and ambition.</p>
+</footer>
+
+</body>
+</html>
